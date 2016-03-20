@@ -1,5 +1,7 @@
 # Campaign Finance Data
 
+http://campaign-finance.phl.io/
+
 ## Guiding Principles
 * Empower voters to make informed decisions
 * Don't single out individual contributors - we're not doing this to facilitate punitive actions
