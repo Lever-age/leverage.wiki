@@ -1,4 +1,4 @@
-# Data Sources
+# Data
 [[Philly Campaign Finance record search site|http://phila-records.com/campaign-finance/web/]]  
 
 # Technology
