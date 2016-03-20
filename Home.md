@@ -13,3 +13,5 @@ Please log any questions in the repo issues log (access through the Issues tab a
 ## Handy Stuff
 
 [[Links]]
+
+[[Characteristics of Transactional Donations]]
