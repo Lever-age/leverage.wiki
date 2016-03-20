@@ -10,6 +10,6 @@ http://campaign-finance.phl.io/
 ## Project Deets
 Please log any questions in the repo issues log (access through the Issues tab above).
 
-## Handy Stuff
+## Reference
 
 [[Characteristics of Transactional Donations]]  
