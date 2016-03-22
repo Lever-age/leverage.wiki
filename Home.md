@@ -1,4 +1,4 @@
-# Leverage: Wiki
+# Leverage Wiki
 
 Prototype: http://campaign-finance.phl.io/
 
