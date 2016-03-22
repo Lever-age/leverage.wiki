@@ -1,6 +1,6 @@
-# Campaign Finance Data
+# Leverage: Philly Campaign Finance
 
-http://campaign-finance.phl.io/
+Prototype: http://campaign-finance.phl.io/
 
 ## Guiding Principles
 * Empower voters to make informed decisions
