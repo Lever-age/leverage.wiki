@@ -1,8 +1,8 @@
 
 **Table of Contents**
 
-* [[Getting Leverage|https://github.com/BayoAdejare/Leverage/wiki/Getting-Started]]  
-* [[Getting Leverage|https://github.com/BayoAdejare/Leverage/wiki/Getting-Started#installing-leverage]]
+* [[Getting Leverage|#Getting-Started]]  
+* [[Installing Leverage|#installing-leverage]]
     * Dependencies
         * Recommended packages
         * Optional packages
