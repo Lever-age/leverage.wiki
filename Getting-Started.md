@@ -1,8 +1,8 @@
 
 **Table of Contents**
 
-* [[Getting Leverage|#Getting-Started]]  
-* [[Installing Leverage|#installing-leverage]]
+* [Getting Leverage](#getting-leverage)
+* [Installing Leverage](#installing-leverage)
     * Dependencies
         * Recommended packages
         * Optional packages
