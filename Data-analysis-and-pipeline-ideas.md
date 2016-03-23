@@ -9,7 +9,7 @@ The panel suggested a more representative taxonomy of donor categories than the 
 ### Analysis refinements
 
 * Factor in the candidate's donations to their own candidacies (candidate name will come up as the Entity)
-* Break down into the primary and election (primary = cycles 1-3, election = cycles 4-6, annual report = 7). Ignore the cycle column (possible data entry error). Determine by date. Link the dates to the cycles in the [[Annual Data Draft report|https://github.com/CityOfPhiladelphia/campaign-finance-data-cleanup/blob/master/Campaign%20Finance%20Data%20Dictionary_Annual%20Data_Draft.pdf]].
+* Break down finances into the primary and election cycles (primary = cycles 1-3, election = cycles 4-6, annual report = 7). Determine the cycle by comparing the transaction date to the [[Annual Data Draft report|https://github.com/CityOfPhiladelphia/campaign-finance-data-cleanup/blob/master/Campaign%20Finance%20Data%20Dictionary_Annual%20Data_Draft.pdf]]. Ignore the cycle column, as there are known data entry problems.
 
 ### Database schema
 
