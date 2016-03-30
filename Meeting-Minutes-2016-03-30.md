@@ -2,10 +2,10 @@
 
 ##Agenda
 * Establishing teams:
-..* Data Analysis Team
-..* Technology(?) Team
-..* Visualization Team
-..* Admin Support Team
+*** Data Analysis Team
+*** Technology(?) Team
+*** Visualization Team
+*** Admin Support Team
 * Team by team status updates
 * Work item process discussion
 * Onboarding discussion
