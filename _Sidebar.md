@@ -1,4 +1,5 @@
 [[Ideas|Ideas]]  
 [[Waffle Kanban board|https://waffle.io/BayoAdejare/PhillyDemHack]]  
+[[Meeting Minutes]]  
 [[Use Cases]]  
 [[Handy links|Links]]  
