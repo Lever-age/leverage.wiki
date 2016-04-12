@@ -3,7 +3,7 @@
 [[Philly campaign data GitHub repo|https://github.com/CityOfPhiladelphia/campaign-finance-data-cleanup]]  
 
 # Technology
-[[Google Charts|https://developers.google.com/chart/interactive/docs/quick_start#how-about-a-bar-chart]]  
+[[NVD3.js Reusable D3.js Charts|http://nvd3.org/]]  
 [[Markdown cheatsheet|http://assemble.io/docs/Cheatsheet-Markdown.html]]  
 [[Simple git guide|http://rogerdudler.github.io/git-guide/]]  
 [[Wiki syntax cheatsheet|https://github.com/gollum/gollum/wiki]]  
