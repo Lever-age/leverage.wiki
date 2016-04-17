@@ -10,14 +10,4 @@ In order to extend this work beyond one election cycle, we will need to use a fe
 
 * Factor in the candidate's donations to their own candidacies (candidate name will come up as the Entity)
 * Break down finances into the primary and election cycles (primary = cycles 1-3, election = cycles 4-6, annual report = 7). Determine the cycle by comparing the transaction date to the [[Annual Data Draft report|https://github.com/CityOfPhiladelphia/campaign-finance-data-cleanup/blob/master/Campaign%20Finance%20Data%20Dictionary_Annual%20Data_Draft.pdf]]. Ignore the cycle column, as there are known data entry problems.
-* Create an automated process that accepts new reports, classifies donors (and candidates, if applicable), and updates candidate totals. 
-
-#### Data pipeline
-
-Automating the classification process will require a new data pipeline. Besides the classification process, some of the challenges include:
-
-* Matching donors across multiple records/campaigns/etc.
-* Deduping entries across amended submissions.
-* Matching entities to campaigns.
-
-As we continue focusing on municipal elections, manually matching entities to campaigns remains feasible, but this will need to be changed in the long-term. Matching donors across records is a much bigger challenge. Donors can be identified by name and address, but this is plagued by typos and lack of consistency (e.g.; firstname lastname; lastname, firstname; firstname middleinitial lastname, honorific; etc.). I recently found [libpostal](https://github.com/openvenues/libpostal), an external library that does an excellent job of normalizing addresses, and have installed it on the server. 
+* Create an automated process that accepts new reports, classifies donors (and candidates, if applicable), and updates candidate totals. There's a separate page on the [[Data pipeline|Data-pipeline]] to discuss these issues.
