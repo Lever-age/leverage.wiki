@@ -30,10 +30,10 @@ What platform will we use to visualize data? What are our selection criteria?
 Documentation about our current process, blog post about our process
 
 ### Infrastructure
-Build out an API that can be used by the frontend
+Build out an API that can be used by the frontend    
 Sort out the specifics of the stack
 
 ### Strategy
-Clarify the audience: let's consider all the possible groups that would use the site
-Survey potential audience
-Schedule of receiving data, when the data is going to be released
+Clarify the audience: let's consider all the possible groups that would use the site    
+Survey potential audience    
+Schedule of receiving data, when the data is going to be released    
