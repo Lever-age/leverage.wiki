@@ -23,7 +23,7 @@ Will use Bootstrap for the front end
 Let's use a library instead of D3 for now. D3 is a bit too work intensive
 
 ## Next Steps
-Visualization Team
+### Visualization Team
 What platform will we use to visualize data? What are our selection criteria?
 
 ### Data Analysis
