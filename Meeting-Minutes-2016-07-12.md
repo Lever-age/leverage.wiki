@@ -6,6 +6,6 @@
   * What prep do we need to do?
   * How do we get everyone hype so they will attend?
 * Planning fall hackfest redeux
-  * What dates should we shoot for?
+  * What dates are reasonable?
   * How do we find a facility?
   * Start discussing/thinking about projects
