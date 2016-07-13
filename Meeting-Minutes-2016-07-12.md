@@ -47,7 +47,7 @@ Next steps:
 * Get focus group participants
 
 ### Preparation
-Click here for an up-to-date list of tasks.
+[Click here for an up-to-date list of tasks.](https://docs.google.com/spreadsheets/d/11vzSQ_Gpbmz2Ix7kQIjAsBuHMDmrTmM1so7DICqWf-I/edit?usp=sharing)
 
 ## Planning August feature workshop
 * Chris M will lead the team through creating user stories for the features we want to see in the application
