@@ -1,5 +1,5 @@
 [[Ideas|Ideas]]  
-[[Waffle Kanban board|https://waffle.io/BayoAdejare/PhillyDemHack]]  
+[[Waffle Kanban board|https://waffle.io/Lever-age/Leverage]]  
 [[Meeting Minutes]]  
 [[Use Cases]]  
 [[Handy links|Links]]  
